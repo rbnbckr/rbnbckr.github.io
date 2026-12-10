@@ -26,7 +26,7 @@ SIAM Journal on Discrete Mathematics (**SIDMA**). 2026.
 
 * Ruben Becker, Giuseppa Castiglione, Giovanna D'Agostino, Alberto Policriti, Nicola Prezza, Antonio Restivo, Brian Riccardi.\
 *Locally Testable Languages Meet Wheeler Languages.*\
-Information and Computation (**I&C 2026**).
+Information and Computation (**I&C**) 2026.
 
 * Ruben Becker, Yuval Emek, Mohsen Ghaffari, Christoph Lenzen.\
 *Decentralized Low Stretch Trees via Low Diameter Graph Decompositions.*\
