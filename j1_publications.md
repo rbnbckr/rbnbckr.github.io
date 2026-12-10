@@ -24,6 +24,10 @@ Journal of Computer and System Sciences (**JCSS**). 2026.
 *Giant Components in Random Temporal Graphs.*\
 SIAM Journal on Discrete Mathematics (**SIDMA**). 2026.
 
+* Ruben Becker, Giuseppa Castiglione, Giovanna D'Agostino, Alberto Policriti, Nicola Prezza, Antonio Restivo, Brian Riccardi.\
+*Locally Testable Languages Meet Wheeler Languages.*\
+Information and Computation (**I&C 2026**).
+
 * Ruben Becker, Yuval Emek, Mohsen Ghaffari, Christoph Lenzen.\
 *Decentralized Low Stretch Trees via Low Diameter Graph Decompositions.*\
 SIAM Journal on Computing (**SICOMP**). 2024.
